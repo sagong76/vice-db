@@ -3,7 +3,7 @@ import { AlertTriangle, BadgeCheck, ChevronRight, GitCompare, MapPinned } from '
 import type { MapPin, Vehicle } from '../types';
 import { PIN_BY_ID, VEHICLES } from '../data';
 import { classColor, displayName, formatPrice } from '../utils';
-import { isPlainClick, vehiclePath } from '../router';
+import { isPlainClick, locationPath, vehiclePath } from '../router';
 import { StatBar } from './StatBar';
 import { VehicleImage } from './VehicleImage';
 import { AdSlot } from './AdSlot';
@@ -229,6 +229,14 @@ export function VehiclePage({ vehicle: v, navigate }: VehiclePageProps) {
             >
               <MapPinned className="h-4 w-4" /> Show on the interactive map
             </a>
+            {pin.hasPage && (
+              <a
+                {...link(locationPath(pin.slug))}
+                className="ml-2 inline-flex items-center gap-2 rounded-lg border border-ink-600 px-3 py-2 text-sm font-semibold text-white transition hover:border-pink-neon/50"
+              >
+                {pin.video ? 'Directions & video guide' : 'Directions'}
+              </a>
+            )}
           </div>
         ) : (
           <p className="text-ink-100">

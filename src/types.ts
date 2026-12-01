@@ -34,15 +34,36 @@ export interface MapPin {
   description: string;
   linked_car_id: string;
   verified: boolean;
+  /** URL part for /locations/<slug>/ */
+  slug: string;
+  /** YouTube guide video, from the sheet's video_url column. */
+  video: PinVideo | null;
+  /** Our own in-game screenshot (/images/locations/<slug>.webp) or null. */
+  image: string | null;
+  updated: string;
+  /** Only pins backed by a video or verified in-game get their own indexable page. */
+  hasPage: boolean;
 }
 
-export type ViewTab = 'map' | 'vehicles' | 'compare';
+export interface PinVideo {
+  id: string;
+  /** Start time in seconds (from ?t= in the shared link). */
+  start: number;
+  title: string;
+  channel: string;
+  channelUrl: string;
+}
+
+export type ViewTab = 'map' | 'locations' | 'vehicles' | 'compare';
 
 export type Route =
   | { name: 'map' }
   | { name: 'vehicles' }
   | { name: 'compare' }
   | { name: 'vehicle'; id: string }
+  | { name: 'locations' }
+  | { name: 'category'; category: PinCategory }
+  | { name: 'location'; slug: string }
   | { name: 'notfound' };
 
 export interface FoundState {

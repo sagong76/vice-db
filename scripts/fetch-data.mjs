@@ -4,7 +4,7 @@
 //
 // If the download fails (offline, sheet not public), the last committed JSON is kept
 // so the build still succeeds.
-import { writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const SHEET_ID = process.env.SHEET_ID || '1X-iXmEIPEgvWptnvVByzoTZk5W8DnaTMBPlx--NxsEo';
 const TABS = { Vehicles: 'src/data/vehicles.json', Map_Pins: 'src/data/pins.json' };
@@ -54,3 +54,34 @@ for (const [tab, out] of Object.entries(TABS)) {
   }
 }
 if (failed) console.warn(`[fetch-data] ${failed} tab(s) used cached data`);
+
+// Look up title + channel for every YouTube link in Map_Pins via YouTube's public oEmbed
+// endpoint (no API key). Results are cached in src/data/videos.json, so only new videos
+// are requested and an offline build still has the names.
+const VIDEOS_FILE = 'src/data/videos.json';
+const videos = existsSync(VIDEOS_FILE) ? JSON.parse(readFileSync(VIDEOS_FILE, 'utf8')) : {};
+const pins = existsSync(TABS.Map_Pins) ? JSON.parse(readFileSync(TABS.Map_Pins, 'utf8')) : [];
+const ids = new Set();
+for (const p of pins) {
+  const v = String(p.video_url ?? '').trim();
+  const m = /^[A-Za-z0-9_-]{11}$/.test(v)
+    ? [v, v]
+    : v.match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/|\/live\/)([A-Za-z0-9_-]{11})/);
+  if (m) ids.add(m[1]);
+}
+let looked = 0;
+for (const id of ids) {
+  if (videos[id]?.title) continue;
+  try {
+    const url = `https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(`https://www.youtube.com/watch?v=${id}`)}`;
+    const res = await fetch(url, { signal: AbortSignal.timeout(15000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const { title, author_name, author_url } = await res.json();
+    videos[id] = { title, author_name, author_url };
+    looked++;
+  } catch (err) {
+    console.warn(`[fetch-data] video ${id}: ${err.message} (private, deleted or offline?)`);
+  }
+}
+writeFileSync(VIDEOS_FILE, JSON.stringify(videos, null, 2) + '\n');
+console.log(`[fetch-data] videos: ${ids.size} linked, ${looked} newly looked up`);

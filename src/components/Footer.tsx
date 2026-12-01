@@ -7,7 +7,7 @@ export function Footer() {
             © 2026 VICE.DB (gta6vicedb.com). All rights reserved.
           </p>
           <p>
-            VICE.DB is an independent, unofficial fan-made database and interactive map for Grand Theft Auto VI and is not affiliated with, endorsed, or sponsored by Rockstar Games or Take-Two Interactive Software, Inc. All game trademarks belong to their respective owners. Vehicle images are our own in-game screenshots unless credited otherwise. Select community data is adapted under CC BY-SA 3.0 with attribution to{' '}
+            VICE.DB is an independent, unofficial fan-made database and interactive map for Grand Theft Auto VI and is not affiliated with, endorsed, or sponsored by Rockstar Games or Take-Two Interactive Software, Inc. All game trademarks belong to their respective owners. Screenshots are our own in-game captures unless credited otherwise. Embedded videos are hosted on YouTube and belong to their creators. Select community data is adapted under CC BY-SA 3.0 with attribution to{' '}
             <a
               href="https://gta.fandom.com"
               target="_blank"

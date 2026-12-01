@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useState } from 'react';
 import type { ViewTab } from './types';
-import { PINS, VEHICLES, VEHICLE_BY_ID } from './data';
+import { CATEGORY_SLUG, PAGE_CATEGORIES, PINS, PIN_BY_SLUG, VEHICLES, VEHICLE_BY_ID } from './data';
 import { useFoundPins } from './useFoundPins';
-import { isPlainClick, useRouter, vehiclePath } from './router';
-import { applyMeta, metaFor } from './seo';
+import { categoryPath, isPlainClick, locationPath, useRouter, vehiclePath } from './router';
+import { applyMeta, categoryTitle, metaFor } from './seo';
 import { displayName } from './utils';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -11,8 +11,10 @@ import { MapView } from './components/MapView';
 import { VehicleDBView } from './components/VehicleDBView';
 import { VehiclePage } from './components/VehiclePage';
 import { CompareView } from './components/CompareView';
+import { LocationPage } from './components/LocationPage';
+import { LocationsView } from './components/LocationsView';
 
-const TAB_PATHS: Record<ViewTab, string> = { map: '/', vehicles: '/vehicles/', compare: '/compare/' };
+const TAB_PATHS: Record<ViewTab, string> = { map: '/', locations: '/locations/', vehicles: '/vehicles/', compare: '/compare/' };
 
 function App({ initialPath }: { initialPath: string }) {
   const { found, toggle } = useFoundPins();
@@ -33,7 +35,15 @@ function App({ initialPath }: { initialPath: string }) {
   }, [route]);
 
   const activeTab: ViewTab | null =
-    route.name === 'map' ? 'map' : route.name === 'compare' ? 'compare' : route.name === 'notfound' ? null : 'vehicles';
+    route.name === 'map'
+      ? 'map'
+      : route.name === 'compare'
+        ? 'compare'
+        : route.name === 'locations' || route.name === 'location' || route.name === 'category'
+          ? 'locations'
+          : route.name === 'notfound'
+            ? null
+            : 'vehicles';
 
   const switchTab = useCallback((t: ViewTab) => navigate(TAB_PATHS[t]), [navigate]);
   const openVehicle = useCallback((id: string) => navigate(vehiclePath(id)), [navigate]);
@@ -80,6 +90,7 @@ function App({ initialPath }: { initialPath: string }) {
               onToggleFound={toggle}
               globalSearch={search}
               onSelectVehicle={openVehicle}
+              onOpenLocation={(slug) => navigate(locationPath(slug))}
               onSwitchTab={switchTab}
               focusPinId={focusPinId}
               onClearFocus={() => setFocusPinId(null)}
@@ -88,10 +99,30 @@ function App({ initialPath }: { initialPath: string }) {
             <section className="mx-auto max-w-5xl px-3 py-8 sm:px-5">
               <h1 className="font-display text-2xl font-bold text-white">GTA 6 Interactive Map of Leonida</h1>
               <p className="mt-2 leading-relaxed text-ink-100">
-                Find free car spawns, weapons, collectibles and money spots across Vice City and the rest of
-                Leonida. Tick pins as found to track your progress; it is saved in your browser. Locations marked
-                unverified come from early reports and are checked in-game as we play.
+                Find weapons, collectibles, money spots and free cars across Vice City and the rest of Leonida.
+                Click a pin for short directions and a video guide from a GTA YouTuber that starts exactly where the
+                spot is shown, so you see the map position and the walkthrough together. Tick pins as found to track
+                your progress; it is saved in your browser.
               </p>
+              {PAGE_CATEGORIES.length > 0 && (
+                <ul className="mt-4 flex flex-wrap gap-2">
+                  {PAGE_CATEGORIES.map((c) => (
+                    <li key={c}>
+                      <a
+                        href={categoryPath(c)}
+                        onClick={(e) => {
+                          if (!isPlainClick(e)) return;
+                          e.preventDefault();
+                          navigate(categoryPath(c));
+                        }}
+                        className="inline-block rounded-full border border-ink-600 bg-ink-850 px-3 py-1 text-sm text-ink-100 hover:border-pink-neon/50 hover:text-white"
+                      >
+                        All {categoryTitle(c).toLowerCase()} ({PINS.filter((p) => p.category === c && p.hasPage).length})
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
               {freeCars.length > 0 && (
                 <>
                   <h2 className="mt-6 font-display text-xl font-semibold text-white">
@@ -129,6 +160,13 @@ function App({ initialPath }: { initialPath: string }) {
         )}
         {route.name === 'vehicle' && (
           <VehiclePage key={route.id} vehicle={VEHICLE_BY_ID.get(route.id)!} navigate={navigate} />
+        )}
+        {route.name === 'locations' && <LocationsView navigate={navigate} />}
+        {route.name === 'category' && (
+          <LocationsView key={CATEGORY_SLUG[route.category]} category={route.category} navigate={navigate} />
+        )}
+        {route.name === 'location' && (
+          <LocationPage key={route.slug} pin={PIN_BY_SLUG.get(route.slug)!} navigate={navigate} />
         )}
         {route.name === 'compare' && (
           <CompareView
