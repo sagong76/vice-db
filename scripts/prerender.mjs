@@ -6,13 +6,21 @@ import { pathToFileURL } from 'node:url';
 
 const SITE = 'https://gta6vicedb.com';
 const template = readFileSync('dist/index.html', 'utf8');
-const { render, VEHICLES } = await import(pathToFileURL('dist-server/entry-server.js').href);
+const { render, VEHICLES, LOCATION_ROUTES, PIN_UPDATED } = await import(pathToFileURL('dist-server/entry-server.js').href);
 
 const today = new Date().toISOString().slice(0, 10);
-const routes = ['/', '/vehicles/', '/compare/', ...VEHICLES.map((v) => `/vehicles/${v.id}/`)];
+const routes = [
+  '/',
+  ...LOCATION_ROUTES,
+  '/vehicles/',
+  '/compare/',
+  ...VEHICLES.map((v) => `/vehicles/${v.id}/`),
+];
 
+const noindex = new Set();
 function write(route, file) {
   const { html, head } = render(route);
+  if (head.includes('content="noindex"')) noindex.add(route);
   const page = template.replace('<!--head-->', head).replace('<!--app-->', html);
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, page);
@@ -23,11 +31,12 @@ write('/404/', 'dist/404.html');
 
 const lastmod = (route) => {
   const v = VEHICLES.find((x) => route === `/vehicles/${x.id}/`);
-  return /^\d{4}-\d{2}-\d{2}$/.test(v?.updated ?? '') ? v.updated : today;
+  const d = v?.updated ?? PIN_UPDATED[route] ?? '';
+  return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : today;
 };
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${routes.map((r) => `  <url><loc>${SITE}${r}</loc><lastmod>${lastmod(r)}</lastmod></url>`).join('\n')}
+${routes.filter((r) => !noindex.has(r)).map((r) => `  <url><loc>${SITE}${r}</loc><lastmod>${lastmod(r)}</lastmod></url>`).join('\n')}
 </urlset>
 `;
 writeFileSync('dist/sitemap.xml', sitemap);

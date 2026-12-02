@@ -32,6 +32,43 @@ images-src/vehicles/<id>.png       ──┼─▶ npm run build ─▶ dist/ (�
 ### Map_Pins 탭
 기존 컬럼 + **verified** (Yes/비움).
 
+## 2-1. 위치 핀 + 유튜브 영상 등록 (핵심 작업)
+
+사이트의 중심은 **위치 지도**입니다. 핀마다 짧은 설명과, 그 장소가 나오는 유튜브 영상의 **해당 시간**을 연결합니다.
+
+### Map_Pins 탭 열
+| 열 | 필수 | 설명 |
+|---|---|---|
+| pin_id | ✅ | 고유 번호 (예: `pin-101`). 바꾸지 마세요 |
+| category | ✅ | `Weapon` / `Collectible` / `Money Spot` / `Free Car` / `Property` / `Activity` |
+| title | ✅ | 짧은 이름 (예: `Rocket Launcher Drop`). URL이 됩니다 |
+| region | ✅ | 지역 이름 |
+| map_x, map_y | ✅ | 좌표. 지도 주소 끝에 `?coords`를 붙여 열고 위치를 클릭하면 값이 복사됩니다 → `https://gta6vicedb.com/?coords` |
+| description | ✅ | **직접 쓴 2~3문장 길안내.** 예: "공항 남쪽 격납고 2층, 계단 옆 상자. 밤엔 경비 2명." 영상 내용을 옮겨 적지 말고 내 말로 |
+| video_url | | 유튜브 공유 링크. 영상에서 **공유 → "시작 시간" 체크 → 복사** (예: `https://youtu.be/AbCdEfGhIjK?t=192`) |
+| channel_name, channel_url | | 비워두면 빌드 때 유튜브에서 자동으로 채움 |
+| verified | | 내가 게임에서 직접 확인했으면 `Yes` |
+| slug | | 비워두면 title로 자동 생성. 한번 정하면 바꾸지 마세요 |
+| updated | | `2026-12-01` 형식 |
+| linked_car_id | | 무료 차량 핀이면 차량 id |
+
+> 기존 시트에 열이 없다면 `sheet-video-columns.gs` 스크립트로 한 번에 추가합니다 (Apps Script → `addVideoColumns` 실행).
+
+### 어떤 핀이 페이지가 되나
+- `video_url`이 있거나 `verified=Yes`인 핀만 **개별 페이지**(`/locations/<slug>/`)와 카테고리 페이지(`/weapons/` 등)에 나옵니다.
+- 나머지 핀은 지도에만 표시됩니다 (근거 없는 핀이 검색에 노출되지 않도록).
+
+### 이미지 규칙
+- ✅ 내 Xbox 스크린샷: `images-src/locations/<slug>.png`로 업로드 (slug = 페이지 주소 마지막 부분)
+- ✅ 스크린샷이 없으면 유튜브 공식 썸네일이 영상 링크로 자동 표시됨
+- ❌ **다른 유튜버 방송 화면 캡처 금지** (그 유튜버 저작물. 허락받은 경우만, 그때는 image_credit 표기)
+
+### 핀 1개 등록 흐름 (1~2분)
+1. 영상에서 장소가 나오는 순간 일시정지 → 공유 → 시작 시간 체크 → 링크 복사
+2. `https://gta6vicedb.com/?coords` 에서 같은 위치 클릭 → 좌표 복사
+3. 시트에 한 줄 추가 (title, category, region, 좌표, 내 설명, video_url)
+4. 다음날 05:17 자동 배포 (급하면 Actions → Run workflow)
+
 ## 3. 차량 이미지 (Xbox)
 
 1. 게임 포토모드에서 촬영. **규칙: 차 측면 3/4 앞각도, 낮 시간, 차가 화면 중앙, HUD 끄기.** 16:9로 중앙 자동 크롭됩니다.

@@ -1,10 +1,15 @@
 import type { Route, Vehicle } from './types';
-import { PIN_BY_ID, VEHICLES, VEHICLE_BY_ID } from './data';
+import { CATEGORY_SLUG, PINS, PIN_BY_ID, PIN_BY_SLUG, VEHICLES, VEHICLE_BY_ID } from './data';
 import { pathFor } from './router';
 import { displayName, formatPrice } from './utils';
 
 export const SITE_URL = 'https://gta6vicedb.com';
 export const SITE_NAME = 'VICE.DB';
+
+/** "Weapon" -> "Weapons", "Money Spot" -> "Money Spots" */
+export function categoryTitle(c: string): string {
+  return c === 'Free Car' ? 'Free Cars' : c.endsWith('y') ? c.slice(0, -1) + 'ies' : c + 's';
+}
 const DEFAULT_OG = `${SITE_URL}/og-image.jpg`;
 
 export interface PageMeta {
@@ -83,6 +88,52 @@ export function metaFor(route: Route): PageMeta {
             })),
           },
         ],
+      };
+    case 'location': {
+      const p = PIN_BY_SLUG.get(route.slug)!;
+      const cat = CATEGORY_SLUG[p.category];
+      const catName = categoryTitle(p.category);
+      const desc = `${p.title} in ${p.region || 'Leonida'}: ${p.description}`.replace(/\s+/g, ' ');
+      return {
+        title: `${p.title} - GTA 6 ${p.category} Location${p.region ? ` (${p.region})` : ''} | ${SITE_NAME}`,
+        description: (desc.length > 158 ? desc.slice(0, 155) + '...' : desc),
+        canonical,
+        // Only our own screenshot is used for sharing; a creator's thumbnail stays tied to their video.
+        image: p.image ? SITE_URL + p.image : DEFAULT_OG,
+        jsonLd: [
+          breadcrumb([
+            ['Home', '/'],
+            [catName, `/${cat}/`],
+            [p.title, pathFor(route)],
+          ]),
+        ],
+      };
+    }
+    case 'category': {
+      const list = PINS.filter((p) => p.category === route.category && p.hasPage);
+      const name = categoryTitle(route.category);
+      return {
+        title: `All GTA 6 ${route.category} Locations (${list.length}) with Video Guides | ${SITE_NAME}`,
+        description: `Every GTA 6 ${route.category.toLowerCase()} location we have mapped in Leonida (${list.length}), each with a map pin, short directions and a video guide that starts at the right moment.`,
+        canonical,
+        image: DEFAULT_OG,
+        jsonLd: [
+          breadcrumb([
+            ['Home', '/'],
+            [name, pathFor(route)],
+          ]),
+        ],
+      };
+    }
+    case 'locations':
+      return {
+        title: `GTA 6 Locations: Weapons, Collectibles & Secrets with Video Guides | ${SITE_NAME}`,
+        description: `${PIN_BY_SLUG.size} GTA 6 locations in Leonida with map pins, short directions and video guides from GTA YouTubers, linked at the exact timestamp.`,
+        canonical,
+        image: DEFAULT_OG,
+        // Keep the hub out of the index until it has real video-guided locations.
+        noindex: PIN_BY_SLUG.size === 0,
+        jsonLd: [breadcrumb([['Home', '/'], ['Locations', '/locations/']])],
       };
     case 'compare':
       return {

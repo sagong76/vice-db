@@ -5,6 +5,7 @@ import {
   Filter,
   MapPin,
   Minus,
+  Play,
   Plus,
   Search,
   Target,
@@ -13,6 +14,8 @@ import {
 } from 'lucide-react';
 import type { MapPin as MapPinType, PinCategory, Vehicle, ViewTab } from '../types';
 import { categoryMeta } from '../utils';
+import { formatTime, thumbUrl, watchUrl } from '../youtube';
+import { locationPath } from '../router';
 import { AdSlot } from './AdSlot';
 import { TileMap, type TileMapHandle } from './TileMap';
 
@@ -23,6 +26,7 @@ interface MapViewProps {
   onToggleFound: (pinId: string) => void;
   globalSearch: string;
   onSelectVehicle: (id: string) => void;
+  onOpenLocation: (slug: string) => void;
   onSwitchTab: (tab: ViewTab) => void;
   focusPinId: string | null;
   onClearFocus: () => void;
@@ -37,6 +41,7 @@ export function MapView({
   onToggleFound,
   globalSearch,
   onSelectVehicle,
+  onOpenLocation,
   focusPinId,
   onClearFocus,
 }: MapViewProps) {
@@ -369,6 +374,28 @@ export function MapView({
 
               <p className="mb-3 text-sm leading-relaxed text-ink-100">{selected.description}</p>
 
+              {selected.video && (
+                <a
+                  href={watchUrl(selected.video.id, selected.video.start)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group mb-3 flex items-center gap-3 rounded-lg border border-ink-600 bg-ink-850 p-2 transition hover:border-[#ff0033]/60"
+                >
+                  <span className="relative h-14 w-24 shrink-0 overflow-hidden rounded">
+                    <img src={thumbUrl(selected.video.id, 'mq')} alt="" loading="lazy" className="h-full w-full object-cover" />
+                    <span className="absolute inset-0 flex items-center justify-center bg-black/30">
+                      <Play className="h-5 w-5 fill-white text-white" />
+                    </span>
+                  </span>
+                  <span className="min-w-0 text-xs">
+                    <span className="block font-semibold text-white group-hover:text-[#ff4d6d]">
+                      ▶ Watch{selected.video.start ? ` from ${formatTime(selected.video.start)}` : ''}
+                    </span>
+                    {selected.video.channel && <span className="block truncate text-ink-300">by {selected.video.channel}</span>}
+                  </span>
+                </a>
+              )}
+
               <label className="mb-3 flex cursor-pointer items-center gap-2 rounded-lg border border-ink-600 bg-ink-850 px-3 py-2 text-sm transition hover:bg-ink-750">
                 <input
                   type="checkbox"
@@ -381,6 +408,22 @@ export function MapView({
                   <Check className="h-4 w-4 text-emerald-400" />
                 )}
               </label>
+
+              {selected.hasPage && (
+                <a
+                  href={locationPath(selected.slug)}
+                  onClick={(e) => {
+                    if (e.button !== 0 || e.metaKey || e.ctrlKey) return;
+                    e.preventDefault();
+                    setSelected(null);
+                    onOpenLocation(selected.slug);
+                  }}
+                  className="mb-2 flex w-full items-center justify-between rounded-lg border border-ink-600 px-3 py-2 text-sm font-semibold text-white transition hover:border-cyan-neon/50"
+                >
+                  <span>Full directions</span>
+                  <ChevronRight className="h-4 w-4 text-cyan-neon" />
+                </a>
+              )}
 
               {linkedVehicle && (
                 <button

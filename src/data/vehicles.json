@@ -12,7 +12,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-001",
     "image_url": "https://images.unsplash.com/photo-1544829099-b9a0c07fad1a",
-    "description": "Open-top hypercar featuring extreme aerodynamic downforce and top-tier acceleration on Vice City highways."
+    "description": "Open-top hypercar featuring extreme aerodynamic downforce and top-tier acceleration on Vice City highways.",
+    "source_url": ""
   },
   {
     "id": "bravado-banshee",
@@ -27,7 +28,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-002",
     "image_url": "https://images.unsplash.com/photo-1503376780353-7e6692767b70",
-    "description": "Iconic widebody American sports car with high drift potential and aggressive twin-turbo torque."
+    "description": "Iconic widebody American sports car with high drift potential and aggressive twin-turbo torque.",
+    "source_url": ""
   },
   {
     "id": "grotti-cheetah",
@@ -42,7 +44,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1583121274602-3e2820c69888",
-    "description": "Retro 1980s Vice City staple delivering razor-sharp cornering and unmistakable side strakes."
+    "description": "Retro 1980s Vice City staple delivering razor-sharp cornering and unmistakable side strakes.",
+    "source_url": ""
   },
   {
     "id": "declasse-tulip",
@@ -57,22 +60,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-003",
     "image_url": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d",
-    "description": "Heavy-duty Leonida street muscle car built for straight-line pursuits and high durability."
-  },
-  {
-    "id": "nagasaki-airboat",
-    "name": "Nagasaki Vortex Airboat",
-    "manufacturer": "Nagasaki",
-    "class": "Boat",
-    "real_car": "Custom Everglades Fanboat",
-    "price": "380000",
-    "speed": "79",
-    "accel": "85",
-    "handling": "91",
-    "free_spawn": "Yes",
-    "pin_id": "pin-004",
-    "image_url": "https://images.unsplash.com/photo-1567899378494-47b22a2ae96a",
-    "description": "Essential shallow-water fanboat designed to traverse Grassrivers swamps and mudflats effortlessly."
+    "description": "Heavy-duty Leonida street muscle car built for straight-line pursuits and high durability.",
+    "source_url": ""
   },
   {
     "id": "unnamed-pegassi-sports-car",
@@ -85,9 +74,10 @@
     "accel": "90",
     "handling": "88",
     "free_spawn": "Yes",
-    "pin_id": "pin-1, pin-2",
+    "pin_id": "pin-1",
     "image_url": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c",
-    "description": "An unreleased two-door Pegassi supercar combining aggressive styling cues from the Lamborghini Aventador SV and W Motors Lykan HyperSport."
+    "description": "An unreleased two-door Pegassi supercar combining aggressive styling cues from the Lamborghini Aventador SV and W Motors Lykan HyperSport.",
+    "source_url": "https://www.gtabase.com/gta-6/vehicles/"
   },
   {
     "id": "grotti-carbonizzare",
@@ -102,7 +92,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1592198084033-aade902d1aae",
-    "description": "Retractable hardtop grand tourer spotted cruising Ocean Drive with crisp V12 acceleration."
+    "description": "Retractable hardtop grand tourer spotted cruising Ocean Drive with crisp V12 acceleration.",
+    "source_url": ""
   },
   {
     "id": "grotti-furia",
@@ -117,7 +108,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1580273916550-e323be2ae537",
-    "description": "Mid-engine Italian exotic engineered for high-speed coastal highway sprints and tight cornering."
+    "description": "Mid-engine Italian exotic engineered for high-speed coastal highway sprints and tight cornering.",
+    "source_url": ""
   },
   {
     "id": "pfister-comet-s2",
@@ -132,7 +124,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-007",
     "image_url": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d",
-    "description": "Open-air German sports icon offering balanced rear-engine grip across Vice Beach boulevards."
+    "description": "Open-air German sports icon offering balanced rear-engine grip across Vice Beach boulevards.",
+    "source_url": ""
   },
   {
     "id": "invetero-coquette-d10",
@@ -147,22 +140,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-008",
     "image_url": "https://images.unsplash.com/photo-1552519507-88aa2dfa9fdb",
-    "description": "Mid-engine American super-sports coupe delivering sharp track handling and aggressive styling."
-  },
-  {
-    "id": "pegassi-torero-xo",
-    "name": "Pegassi Torero XO",
-    "manufacturer": "Pegassi",
-    "class": "Super",
-    "real_car": "Lamborghini Countach LPI 800-4",
-    "price": "2890000",
-    "speed": "97",
-    "accel": "95",
-    "handling": "90",
-    "free_spawn": "No",
-    "pin_id": "",
-    "image_url": "https://images.unsplash.com/photo-1621135802920-133df287f89c",
-    "description": "Flagship V12 hybrid hypercar paying homage to classic Vice City wedge-shaped supercars."
+    "description": "Mid-engine American super-sports coupe delivering sharp track handling and aggressive styling.",
+    "source_url": ""
   },
   {
     "id": "truffade-thrax",
@@ -177,7 +156,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1600712242805-5f78671b24da",
-    "description": "Track-focused French hypercar combining massive downforce with relentless top-end velocity."
+    "description": "Track-focused French hypercar combining massive downforce with relentless top-end velocity.",
+    "source_url": ""
   },
   {
     "id": "pegassi-infernus-classic",
@@ -192,7 +172,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-009",
     "image_url": "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023",
-    "description": "Legendary 1990s scissor-door supercar built for neon-lit night runs through Downtown Vice."
+    "description": "Legendary 1990s scissor-door supercar built for neon-lit night runs through Downtown Vice.",
+    "source_url": ""
   },
   {
     "id": "grotti-turismo-classic",
@@ -207,37 +188,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1563720223185-11003d516935",
-    "description": "Twin-turbocharged retro icon famous for raw analog throttle response and lightweight agility."
-  },
-  {
-    "id": "benefactor-schlagen-gt",
-    "name": "Benefactor Schlagen GT",
-    "manufacturer": "Benefactor",
-    "class": "Sports",
-    "real_car": "Mercedes-AMG GT",
-    "price": "1300000",
-    "speed": "91",
-    "accel": "88",
-    "handling": "86",
-    "free_spawn": "No",
-    "pin_id": "",
-    "image_url": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8",
-    "description": "Long-hood V8 grand tourer blending luxury cruising comfort with aggressive drift capability."
-  },
-  {
-    "id": "obey-9f-cabrio",
-    "name": "Obey 9F Cabrio",
-    "manufacturer": "Obey",
-    "class": "Sports",
-    "real_car": "Audi R8 Spyder",
-    "price": "130000",
-    "speed": "88",
-    "accel": "85",
-    "handling": "87",
-    "free_spawn": "Yes",
-    "pin_id": "pin-010",
-    "image_url": "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a",
-    "description": "All-wheel-drive convertible sports car offering predictable traction in sudden Leonida rainstorms."
+    "description": "Twin-turbocharged retro icon famous for raw analog throttle response and lightweight agility.",
+    "source_url": "https://driffle.com/blog/gta-6-vehicles-list-n/"
   },
   {
     "id": "ocelot-jugular",
@@ -252,7 +204,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1555215695-3004980ad54e",
-    "description": "Four-door supercharged track sedan capable of outrunning two-seat exotics in city pursuits."
+    "description": "Four-door supercharged track sedan capable of outrunning two-seat exotics in city pursuits.",
+    "source_url": ""
   },
   {
     "id": "ubermacht-cypher",
@@ -267,22 +220,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-011",
     "image_url": "https://images.unsplash.com/photo-1617531653332-bd46c24f2068",
-    "description": "Compact twin-turbo street coupe prized by Leonida street racers for surgical corner exits."
-  },
-  {
-    "id": "annis-elegy-rh8",
-    "name": "Annis Elegy RH8",
-    "manufacturer": "Annis",
-    "class": "Sports",
-    "real_car": "Nissan GT-R (R35)",
-    "price": "95000",
-    "speed": "90",
-    "accel": "92",
-    "handling": "91",
-    "free_spawn": "Yes",
-    "pin_id": "pin-012",
-    "image_url": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd",
-    "description": "Twin-turbo AWD Japanese performance icon delivering unmatched launch grip off the line."
+    "description": "Compact twin-turbo street coupe prized by Leonida street racers for surgical corner exits.",
+    "source_url": ""
   },
   {
     "id": "karin-sultan-rs",
@@ -297,7 +236,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-013",
     "image_url": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2",
-    "description": "Tuned rally-bred street sleeper featuring widebody aero and elite off-road-to-tarmac versatility."
+    "description": "Tuned rally-bred street sleeper featuring widebody aero and elite off-road-to-tarmac versatility.",
+    "source_url": ""
   },
   {
     "id": "bravado-gauntlet-hellfire",
@@ -312,7 +252,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-014",
     "image_url": "https://images.unsplash.com/photo-1612544448445-b8232cff3b6c",
-    "description": "Supercharged drag-strip monster built to dominate straightaways across Port Gellhorn."
+    "description": "Supercharged drag-strip monster built to dominate straightaways across Port Gellhorn.",
+    "source_url": ""
   },
   {
     "id": "vapid-dominator-gtx",
@@ -327,7 +268,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-015",
     "image_url": "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd",
-    "description": "Modern American pony car balancing V8 muscle torque with updated independent rear suspension."
+    "description": "Modern American pony car balancing V8 muscle torque with updated independent rear suspension.",
+    "source_url": ""
   },
   {
     "id": "imponte-ruiner-zz8",
@@ -342,7 +284,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-016",
     "image_url": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7",
-    "description": "Early-2000s T-top street muscle coupe featured in Leonida highway takeover meets."
+    "description": "Early-2000s T-top street muscle coupe featured in Leonida highway takeover meets.",
+    "source_url": ""
   },
   {
     "id": "declasse-vamos",
@@ -357,7 +300,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-017",
     "image_url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf",
-    "description": "Classic heavyweight drag coupe notorious for wheelie launches and unruly rear-end power."
+    "description": "Classic heavyweight drag coupe notorious for wheelie launches and unruly rear-end power.",
+    "source_url": ""
   },
   {
     "id": "declasse-impaler-lx",
@@ -372,22 +316,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-018",
     "image_url": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341",
-    "description": "Full-size 1990s V8 sleeper sedan favored by Vice City street crews and custom builders."
-  },
-  {
-    "id": "bravado-greenwood",
-    "name": "Bravado Greenwood",
-    "manufacturer": "Bravado",
-    "class": "Muscle",
-    "real_car": "Dodge Monaco (1977)",
-    "price": "1465000",
-    "speed": "82",
-    "accel": "80",
-    "handling": "77",
-    "free_spawn": "Yes",
-    "pin_id": "pin-019",
-    "image_url": "https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98",
-    "description": "Armored-capable vintage sedan offering heavy ramming mass for high-heat police escapes."
+    "description": "Full-size 1990s V8 sleeper sedan favored by Vice City street crews and custom builders.",
+    "source_url": ""
   },
   {
     "id": "albany-buccaneer",
@@ -402,7 +332,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-020",
     "image_url": "https://images.unsplash.com/photo-1502877338535-766e1452684a",
-    "description": "Hydraulics-ready classic cruiser showcased at Vice City lowrider block parties."
+    "description": "Hydraulics-ready classic cruiser showcased at Vice City lowrider block parties.",
+    "source_url": ""
   },
   {
     "id": "willard-faction",
@@ -417,7 +348,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-021",
     "image_url": "https://images.unsplash.com/photo-1507136566006-cfc505b114fc",
-    "description": "Turbocharged 1980s blacked-out street legend built for lowrider hydraulics and highway pulls."
+    "description": "Turbocharged 1980s blacked-out street legend built for lowrider hydraulics and highway pulls.",
+    "source_url": ""
   },
   {
     "id": "schyster-deviant",
@@ -432,7 +364,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8",
-    "description": "Restomod classic American muscle coupe combining vintage steel lines with modern track brakes."
+    "description": "Restomod classic American muscle coupe combining vintage steel lines with modern track brakes.",
+    "source_url": ""
   },
   {
     "id": "vapid-chino",
@@ -447,22 +380,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-022",
     "image_url": "https://images.unsplash.com/photo-1489824904134-891ab64532f1",
-    "description": "Suicide-door luxury convertible cruiser built for slow sunset rolls along Ocean Beach."
-  },
-  {
-    "id": "declasse-tampa",
-    "name": "Declasse Tampa",
-    "manufacturer": "Declasse",
-    "class": "Muscle",
-    "real_car": "Dodge Dart / Ford Mustang",
-    "price": "375000",
-    "speed": "83",
-    "accel": "84",
-    "handling": "78",
-    "free_spawn": "Yes",
-    "pin_id": "pin-023",
-    "image_url": "https://images.unsplash.com/photo-1566008885218-90abf9200ddb",
-    "description": "Lightweight 1960s compact muscle car offering snappy throttle response on tight urban streets."
+    "description": "Suicide-door luxury convertible cruiser built for slow sunset rolls along Ocean Beach.",
+    "source_url": ""
   },
   {
     "id": "imponte-phoenix",
@@ -477,22 +396,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-024",
     "image_url": "https://images.unsplash.com/photo-1553440569-bcc63803a83d",
-    "description": "Hood-bird decal classic muscle icon easily spotted cruising Leonida's coastal highways."
-  },
-  {
-    "id": "cheval-picador",
-    "name": "Cheval Picador",
-    "manufacturer": "Cheval",
-    "class": "Muscle",
-    "real_car": "Chevrolet El Camino (1971)",
-    "price": "9000",
-    "speed": "79",
-    "accel": "80",
-    "handling": "76",
-    "free_spawn": "Yes",
-    "pin_id": "pin-025",
-    "image_url": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b",
-    "description": "All-wheel-drive utility coupe pickup ideal for hauling gear across rural Leonida dirt roads."
+    "description": "Hood-bird decal classic muscle icon easily spotted cruising Leonida's coastal highways.",
+    "source_url": ""
   },
   {
     "id": "vapid-blade",
@@ -507,7 +412,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-026",
     "image_url": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e",
-    "description": "Gasser-stance vintage drag racer boasting explosive low-end launch acceleration."
+    "description": "Gasser-stance vintage drag racer boasting explosive low-end launch acceleration.",
+    "source_url": ""
   },
   {
     "id": "pegassi-speeder",
@@ -522,7 +428,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-027",
     "image_url": "https://images.unsplash.com/photo-1544551763-46a013bb70d5",
-    "description": "Mahogany-decked luxury Italian speedboat built for fast crossings between Vice City islands."
+    "description": "Mahogany-decked luxury Italian speedboat built for fast crossings between Vice City islands.",
+    "source_url": "https://beebom.com/gta-6-vehicles-list/"
   },
   {
     "id": "shitzu-jetmax",
@@ -537,7 +444,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-028",
     "image_url": "https://images.unsplash.com/photo-1605281317010-fe5ffe798166",
-    "description": "Twin-engine offshore racing powerboat engineered to outrun coast guard patrols in open water."
+    "description": "Twin-engine offshore racing powerboat engineered to outrun coast guard patrols in open water.",
+    "source_url": ""
   },
   {
     "id": "pegassi-tempesta",
@@ -552,7 +460,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1566473965997-3de9c817e938",
-    "description": "Mid-engine Italian supercar with razor-sharp all-wheel-drive traction on Vice City coastal freeways."
+    "description": "Mid-engine Italian supercar with razor-sharp all-wheel-drive traction on Vice City coastal freeways.",
+    "source_url": ""
   },
   {
     "id": "progen-emerus",
@@ -567,7 +476,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e",
-    "description": "Track-focused British hypercar delivering active aerodynamics and unmatched cornering speed."
+    "description": "Track-focused British hypercar delivering active aerodynamics and unmatched cornering speed.",
+    "source_url": ""
   },
   {
     "id": "grotti-cheetah-95",
@@ -582,7 +492,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-029",
     "image_url": "https://images.unsplash.com/photo-1592853625511-ad0edcc69c07",
-    "description": "Rockstar signature mid-1990s retro-futuristic sports car paying homage to Shore Drive."
+    "description": "Rockstar signature mid-1990s retro-futuristic sports car paying homage to Shore Drive.",
+    "source_url": "https://www.pcgamer.com/gta-6-cars-list"
   },
   {
     "id": "pfister-growler",
@@ -597,7 +508,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-030",
     "image_url": "https://images.unsplash.com/photo-1611821064430-0d40291d0f0b",
-    "description": "Mid-engine German track coupe built for high-speed hairpins and street tuner meets."
+    "description": "Mid-engine German track coupe built for high-speed hairpins and street tuner meets.",
+    "source_url": ""
   },
   {
     "id": "pfister-comet-retro",
@@ -612,7 +524,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-031",
     "image_url": "https://images.unsplash.com/photo-1580274455191-1c62238fa333",
-    "description": "Widebody air-cooled classic sports car spotted tearing through neon-lit Vice Beach streets."
+    "description": "Widebody air-cooled classic sports car spotted tearing through neon-lit Vice Beach streets.",
+    "source_url": ""
   },
   {
     "id": "annis-elegy-retro",
@@ -627,7 +540,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-032",
     "image_url": "https://images.unsplash.com/photo-1607603750909-408e193868c7",
-    "description": "Legendary Japanese street tuner with twin-turbo AWD grip and deep customization options."
+    "description": "Legendary Japanese street tuner with twin-turbo AWD grip and deep customization options.",
+    "source_url": ""
   },
   {
     "id": "obey-omnis-egt",
@@ -642,7 +556,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1614200187524-dc4b892acf16",
-    "description": "All-electric luxury four-door grand tourer delivering instant torque and silent acceleration."
+    "description": "All-electric luxury four-door grand tourer delivering instant torque and silent acceleration.",
+    "source_url": "https://www.gtabase.com/gta-6/vehicles/omnis-e-gt"
   },
   {
     "id": "dinka-sugoi",
@@ -657,7 +572,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-033",
     "image_url": "https://images.unsplash.com/photo-1609521263047-f8f205293f24",
-    "description": "Aggressive front-wheel-drive hot hatch favored by Vice City underground street racing crews."
+    "description": "Aggressive front-wheel-drive hot hatch favored by Vice City underground street racing crews.",
+    "source_url": ""
   },
   {
     "id": "declasse-mamba-gt",
@@ -672,7 +588,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1514316454349-750a7fd3da3a",
-    "description": "Open-top vintage V8 roadster combining classic American curves with raw rear-wheel-drive power."
+    "description": "Open-top vintage V8 roadster combining classic American curves with raw rear-wheel-drive power.",
+    "source_url": ""
   },
   {
     "id": "ubermacht-sentinel-classic",
@@ -687,7 +604,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-034",
     "image_url": "https://images.unsplash.com/photo-1556189250-72ba954cfc2b",
-    "description": "Boxy 1980s German touring coupe available in both hardtop and Vice City cabriolet trims."
+    "description": "Boxy 1980s German touring coupe available in both hardtop and Vice City cabriolet trims.",
+    "source_url": ""
   },
   {
     "id": "bravado-buffalo-stx",
@@ -702,7 +620,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-035",
     "image_url": "https://images.unsplash.com/photo-1617814076367-b759c7d7e738",
-    "description": "Modern supercharged four-door muscle saloon combining executive armor options with blistering speed."
+    "description": "Modern supercharged four-door muscle saloon combining executive armor options with blistering speed.",
+    "source_url": ""
   },
   {
     "id": "vapid-dominator-asp",
@@ -717,7 +636,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-036",
     "image_url": "https://images.unsplash.com/photo-1547744152-14d985cb937f",
-    "description": "Millennium-era street racer equipped with a high-profile rear wing and aggressive V8 exhaust note."
+    "description": "Millennium-era street racer equipped with a high-profile rear wing and aggressive V8 exhaust note.",
+    "source_url": ""
   },
   {
     "id": "vapid-ganado",
@@ -732,14 +652,15 @@
     "free_spawn": "Yes",
     "pin_id": "pin-037",
     "image_url": "https://images.unsplash.com/photo-1532581140115-3e355d1ed1de",
-    "description": "Jason Duval signature low-riding classic coupe utility pickup featuring custom Retro Build modkit support."
+    "description": "Jason Duval signature low-riding classic coupe utility pickup featuring custom Retro Build modkit support.",
+    "source_url": ""
   },
   {
     "id": "vapid-sirius",
     "name": "Vapid Sirius",
     "manufacturer": "Vapid",
     "class": "Muscle",
-    "real_car": "American Muscle Coupe",
+    "real_car": "Dodge Charger (classic)",
     "price": "680000",
     "speed": "86",
     "accel": "87",
@@ -747,7 +668,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1504215680853-026ed2a45def",
-    "description": "Classic turquoise muscle coupe with a factory rear deck spoiler from the Wyman Classic Car Collection."
+    "description": "Classic turquoise muscle coupe with a factory rear deck spoiler from the Wyman Classic Car Collection.",
+    "source_url": "https://www.pcgamer.com/gta-6-cars-list"
   },
   {
     "id": "declasse-vigero-zx",
@@ -762,7 +684,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1571607388263-1044f9ea01dd",
-    "description": "Sixth-generation open-top American muscle car built for high-speed Ocean Drive cruising."
+    "description": "Sixth-generation open-top American muscle car built for high-speed Ocean Drive cruising.",
+    "source_url": ""
   },
   {
     "id": "vapid-stanier-55",
@@ -777,7 +700,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-038",
     "image_url": "https://images.unsplash.com/photo-1511407397940-d57f68e81203",
-    "description": "Timeless two-tone 1950s classic cruiser included in the Vintage Vice City Pack."
+    "description": "Timeless two-tone 1950s classic cruiser included in the Vintage Vice City Pack.",
+    "source_url": ""
   },
   {
     "id": "benefactor-schafter-v12",
@@ -792,7 +716,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-039",
     "image_url": "https://images.unsplash.com/photo-1617654112368-307921291f42",
-    "description": "Twin-turbo V12 executive saloon offering supercar-rivaling top speed in a discreet four-door body."
+    "description": "Twin-turbo V12 executive saloon offering supercar-rivaling top speed in a discreet four-door body.",
+    "source_url": ""
   },
   {
     "id": "enus-windsor",
@@ -807,7 +732,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1541348263662-e068662d82af",
-    "description": "Ultra-luxury British grand touring coupe frequently parked outside Starfish Island estates."
+    "description": "Ultra-luxury British grand touring coupe frequently parked outside Starfish Island estates.",
+    "source_url": ""
   },
   {
     "id": "enus-jubilee",
@@ -822,7 +748,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1631295868223-63265b40d9e4",
-    "description": "Flagship ultra-luxury SUV combining VIP street presence with heavy-duty chassis stability."
+    "description": "Flagship ultra-luxury SUV combining VIP street presence with heavy-duty chassis stability.",
+    "source_url": ""
   },
   {
     "id": "gallivanter-baller-ii",
@@ -837,7 +764,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-040",
     "image_url": "https://images.unsplash.com/photo-1563720360172-67b8f3dce741",
-    "description": "Iconic British luxury SUV spotted along Vice City upscale shopping districts."
+    "description": "Iconic British luxury SUV spotted along Vice City upscale shopping districts.",
+    "source_url": ""
   },
   {
     "id": "albany-cavalcade-xl",
@@ -852,7 +780,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-041",
     "image_url": "https://images.unsplash.com/photo-1533106418989-88406c7cc8ca",
-    "description": "Full-size performance American SUV with supercharged V8 power and massive cabin capacity."
+    "description": "Full-size performance American SUV with supercharged V8 power and massive cabin capacity.",
+    "source_url": ""
   },
   {
     "id": "benefactor-dubsta",
@@ -867,7 +796,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-042",
     "image_url": "https://images.unsplash.com/photo-1520031441872-265e4ff70366",
-    "description": "Boxy German luxury 4x4 engineered to handle both Downtown boulevards and Mount Kalaga trails."
+    "description": "Boxy German luxury 4x4 engineered to handle both Downtown boulevards and Mount Kalaga trails.",
+    "source_url": ""
   },
   {
     "id": "declasse-granger-3600lx",
@@ -882,7 +812,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-043",
     "image_url": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d",
-    "description": "Heavy-duty full-size SUV capable of carrying a full crew across Leonida highways."
+    "description": "Heavy-duty full-size SUV capable of carrying a full crew across Leonida highways.",
+    "source_url": ""
   },
   {
     "id": "vapid-dominator-buggy-67",
@@ -897,7 +828,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-044",
     "image_url": "https://images.unsplash.com/photo-1519752594763-2633d8d4ea29",
-    "description": "Custom Mud Club off-road monster engineered for tearing through Mount Kalaga backwoods and mud pits."
+    "description": "Custom Mud Club off-road monster engineered for tearing through Mount Kalaga backwoods and mud pits.",
+    "source_url": ""
   },
   {
     "id": "vapid-caracara-4x4",
@@ -912,7 +844,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-045",
     "image_url": "https://images.unsplash.com/photo-1559416523-140ddc3d238c",
-    "description": "Heavy-duty desert-runner pickup truck built for rural Leonida dirt tracks and towing."
+    "description": "Heavy-duty desert-runner pickup truck built for rural Leonida dirt tracks and towing.",
+    "source_url": ""
   },
   {
     "id": "vapid-riata-classic",
@@ -927,7 +860,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-046",
     "image_url": "https://images.unsplash.com/photo-1519681393784-d120267933ba",
-    "description": "Retro body-on-frame 4x4 SUV sporting signature sunset side stripes for coastal dune driving."
+    "description": "Retro body-on-frame 4x4 SUV sporting signature sunset side stripes for coastal dune driving.",
+    "source_url": ""
   },
   {
     "id": "declasse-walton-l35",
@@ -942,7 +876,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-047",
     "image_url": "https://images.unsplash.com/photo-1542362567-b07e54358753",
-    "description": "Lifted 1990s compact off-road pickup customized for mudding in rural Leonida."
+    "description": "Lifted 1990s compact off-road pickup customized for mudding in rural Leonida.",
+    "source_url": ""
   },
   {
     "id": "dinka-enduro",
@@ -957,7 +892,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-048",
     "image_url": "https://images.unsplash.com/photo-1558981806-ec527fa84c39",
-    "description": "Army fatigue-styled dual-sport trail bike included among Jason Safehouse Vehicles."
+    "description": "Army fatigue-styled dual-sport trail bike included among Jason Safehouse Vehicles.",
+    "source_url": ""
   },
   {
     "id": "principe-alvino-v1",
@@ -972,7 +908,8 @@
     "free_spawn": "No",
     "pin_id": "",
     "image_url": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87",
-    "description": "High-revving Italian superbike built for weaving through dense Vice City highway traffic at top speed."
+    "description": "High-revving Italian superbike built for weaving through dense Vice City highway traffic at top speed.",
+    "source_url": ""
   },
   {
     "id": "maibatsu-sanchez",
@@ -987,7 +924,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-049",
     "image_url": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc",
-    "description": "Lightweight motocross dirt bike ideal for jumping dunes and exploring Mount Kalaga trails."
+    "description": "Lightweight motocross dirt bike ideal for jumping dunes and exploring Mount Kalaga trails.",
+    "source_url": ""
   },
   {
     "id": "nagasaki-carbon-rs",
@@ -1002,7 +940,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-050",
     "image_url": "https://images.unsplash.com/photo-1558981285-6f0c94958bb6",
-    "description": "Carbon-fiber street sportbike delivering explosive acceleration and agile urban cornering."
+    "description": "Carbon-fiber street sportbike delivering explosive acceleration and agile urban cornering.",
+    "source_url": ""
   },
   {
     "id": "shitzu-squalo",
@@ -1017,7 +956,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-051",
     "image_url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13",
-    "description": "Gradient pink-and-blue Vice City speedboat docked at Washington Beach for Gambit Bay runs."
+    "description": "Gradient pink-and-blue Vice City speedboat docked at Washington Beach for Gambit Bay runs.",
+    "source_url": ""
   },
   {
     "id": "speedophile-seashark",
@@ -1032,7 +972,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-052",
     "image_url": "https://images.unsplash.com/photo-1534447677768-be436bb09401",
-    "description": "High-output personal watercraft found across Vice Beach and the Leonida Keys shallows."
+    "description": "High-output personal watercraft found across Vice Beach and the Leonida Keys shallows.",
+    "source_url": ""
   },
   {
     "id": "crest-kayak",
@@ -1047,7 +988,8 @@
     "free_spawn": "Yes",
     "pin_id": "pin-053",
     "image_url": "https://images.unsplash.com/photo-1541625602330-2277a4c46182",
-    "description": "Lightweight single-seat touring kayak for stealthy exploration of Grassrivers waterways."
+    "description": "Lightweight single-seat touring kayak for stealthy exploration of Grassrivers waterways.",
+    "source_url": ""
   },
   {
     "id": "bravado-gauntlet-interceptor",
@@ -1062,6 +1004,7 @@
     "free_spawn": "Yes",
     "pin_id": "pin-054",
     "image_url": "https://images.unsplash.com/photo-1583267746897-2cf415887172",
-    "description": "High-speed Leonida highway patrol pursuit coupe engineered to intercept fleeing supercars."
+    "description": "High-speed Leonida highway patrol pursuit coupe engineered to intercept fleeing supercars.",
+    "source_url": ""
   }
 ]

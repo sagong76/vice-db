@@ -1,4 +1,4 @@
-import { Map, Car, GitCompare, Search } from 'lucide-react';
+import { Map, Car, GitCompare, PlaySquare, Search } from 'lucide-react';
 import { memo } from 'react';
 import type { ViewTab } from '../types';
 import { isPlainClick } from '../router';
@@ -10,10 +10,11 @@ interface HeaderProps {
   onSearch: (q: string) => void;
 }
 
-const HREF: Record<ViewTab, string> = { map: '/', vehicles: '/vehicles/', compare: '/compare/' };
+const HREF: Record<ViewTab, string> = { map: '/', locations: '/locations/', vehicles: '/vehicles/', compare: '/compare/' };
 
 const TABS: { id: ViewTab; label: string; icon: typeof Map }[] = [
   { id: 'map', label: 'Interactive Map', icon: Map },
+  { id: 'locations', label: 'Locations', icon: PlaySquare },
   { id: 'vehicles', label: 'Vehicle DB', icon: Car },
   { id: 'compare', label: 'Compare Cars', icon: GitCompare },
 ];

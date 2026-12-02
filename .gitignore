@@ -4,3 +4,4 @@ dist-server
 .env
 public/images/vehicles/
 src/data/images.json
+public/images/locations/
