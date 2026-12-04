@@ -8,6 +8,8 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const SHEET_ID = process.env.SHEET_ID || '1X-iXmEIPEgvWptnvVByzoTZk5W8DnaTMBPlx--NxsEo';
 const TABS = { Vehicles: 'src/data/vehicles.json', Map_Pins: 'src/data/pins.json' };
+// Column that every real row has; used to detect a broken export.
+const KEY = { Vehicles: 'id', Map_Pins: 'pin_id' };
 
 function parseCsv(text) {
   const rows = [];
@@ -36,12 +38,21 @@ function parseCsv(text) {
 
 let failed = 0;
 for (const [tab, out] of Object.entries(TABS)) {
-  const url = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent(tab)}`;
+  const url = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(tab)}`;
+  // headers=1: without it Google guesses the header rows, and once a sheet has mostly-empty
+  // columns it can fold every data row into the header (one row, no data).
   try {
     const res = await fetch(url, { signal: AbortSignal.timeout(20000) });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const rows = parseCsv(await res.text());
     if (!rows.length) throw new Error('empty sheet');
+    if (!(KEY[tab] in rows[0])) throw new Error(`no "${KEY[tab]}" column (broken export?)`);
+    if (existsSync(out)) {
+      const prev = JSON.parse(readFileSync(out, 'utf8')).length;
+      if (prev >= 10 && rows.length < prev * 0.5) {
+        throw new Error(`only ${rows.length} rows vs ${prev} before; refusing a >50% drop (delete in smaller steps if intended)`);
+      }
+    }
     writeFileSync(out, JSON.stringify(rows, null, 2) + '\n');
     console.log(`[fetch-data] ${tab}: ${rows.length} rows -> ${out}`);
   } catch (err) {

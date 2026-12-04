@@ -7,7 +7,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Spawns inside the VIP parking garage behind the Ocean Drive neon hotel between 22:00 and 04:00.",
-    "linked_car_id": "pegassi-zorrusso"
+    "linked_car_id": "pegassi-zorrusso",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-002",
@@ -17,7 +23,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Frequently parked at the multi-level Marina showroom lot near Downtown.",
-    "linked_car_id": "bravado-banshee"
+    "linked_car_id": "bravado-banshee",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-003",
@@ -27,17 +39,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked next to the abandoned auto repair shop near Port Gellhorn docks.",
-    "linked_car_id": "declasse-tulip"
-  },
-  {
-    "pin_id": "pin-004",
-    "category": "Weapon",
-    "title": "Heavy Assault Rifle",
-    "region": "Leonida Keys",
-    "map_x": "",
-    "map_y": "",
-    "description": "Inside the sunken smuggling boat cabin off the second bridge in Leonida Keys.",
-    "linked_car_id": ""
+    "linked_car_id": "declasse-tulip",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-005",
@@ -47,7 +55,13 @@
     "map_x": "",
     "map_y": "",
     "description": "On the diving board of the central mansion pool on Starfish Island.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-006",
@@ -57,7 +71,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked in the valet driveway of the North Beach luxury resort during daytime.",
-    "linked_car_id": "pfister-comet-s2"
+    "linked_car_id": "pfister-comet-s2",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-007",
@@ -67,7 +87,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked inside the gated circular driveway of the eastern Starfish Island estate.",
-    "linked_car_id": "invetero-coquette-d10"
+    "linked_car_id": "invetero-coquette-d10",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-008",
@@ -77,7 +103,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Spawns under the pink neon archway at the South Beach club strip after midnight.",
-    "linked_car_id": "pegassi-infernus-classic"
+    "linked_car_id": "pegassi-infernus-classic",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-009",
@@ -87,17 +119,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Found inside the underground parking structure near the Vice City metro station.",
-    "linked_car_id": "ubermacht-cypher"
-  },
-  {
-    "pin_id": "pin-010",
-    "category": "Free Car",
-    "title": "Karin Sultan RS Rally Spawn",
-    "region": "Ambrosia",
-    "map_x": "",
-    "map_y": "",
-    "description": "Parked beside the dirt test track behind the Ambrosia sugar mill.",
-    "linked_car_id": "karin-sultan-rs"
+    "linked_car_id": "ubermacht-cypher",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-011",
@@ -107,17 +135,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Idling at the abandoned drag strip warehouse on the northern edge of Port Gellhorn.",
-    "linked_car_id": "bravado-gauntlet-hellfire"
-  },
-  {
-    "pin_id": "pin-012",
-    "category": "Free Car",
-    "title": "Vapid Dominator GTX Spawn",
-    "region": "Port Gellhorn",
-    "map_x": "",
-    "map_y": "",
-    "description": "Parked in front of the roadside diner along the Port Gellhorn coastal highway.",
-    "linked_car_id": "vapid-dominator-gtx"
+    "linked_car_id": "bravado-gauntlet-hellfire",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-013",
@@ -127,7 +151,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked at the gas station intersection on the main highway through Ambrosia.",
-    "linked_car_id": "imponte-ruiner-zz8"
+    "linked_car_id": "imponte-ruiner-zz8",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-014",
@@ -137,7 +167,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Found inside the open shipping container yard at Port Gellhorn South Docks.",
-    "linked_car_id": "declasse-vamos"
+    "linked_car_id": "declasse-vamos",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-015",
@@ -147,7 +183,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked along the mural alley behind the Little Haiti community center.",
-    "linked_car_id": "declasse-impaler-lx"
+    "linked_car_id": "declasse-impaler-lx",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-016",
@@ -157,7 +199,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Showcased outside the lowrider garage on Calle Ocho in Little Cuba.",
-    "linked_car_id": "albany-buccaneer"
+    "linked_car_id": "albany-buccaneer",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-017",
@@ -167,7 +215,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked beside the domino park corner in Little Cuba during evening hours.",
-    "linked_car_id": "willard-faction"
+    "linked_car_id": "willard-faction",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-018",
@@ -177,17 +231,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked along the palm-lined boardwalk loop at the southern tip of Vice Beach.",
-    "linked_car_id": "vapid-chino"
-  },
-  {
-    "pin_id": "pin-019",
-    "category": "Free Car",
-    "title": "Imponte Phoenix Highway Spawn",
-    "region": "Leonida Keys",
-    "map_x": "",
-    "map_y": "",
-    "description": "Parked at the scenic overlook rest stop before the first Leonida Keys bridge.",
-    "linked_car_id": "imponte-phoenix"
+    "linked_car_id": "vapid-chino",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-020",
@@ -197,7 +247,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Hidden inside an open wooden barn northeast of Lake Leonida.",
-    "linked_car_id": "vapid-blade"
+    "linked_car_id": "vapid-blade",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-021",
@@ -207,7 +263,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Docked at Slip #4 of the Vice Beach Yacht Club facing Starfish Island.",
-    "linked_car_id": "pegassi-speeder"
+    "linked_car_id": "pegassi-speeder",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-022",
@@ -217,17 +279,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Moored at a private wooden cove behind the middle island of Leonida Keys.",
-    "linked_car_id": "shitzu-jetmax"
-  },
-  {
-    "pin_id": "pin-023",
-    "category": "Free Car",
-    "title": "Grotti Cheetah '95 Retro Spawn",
-    "region": "Starfish Island",
-    "map_x": "",
-    "map_y": "",
-    "description": "Parked inside the palm-shaded carport of the western Starfish Island villa.",
-    "linked_car_id": "grotti-cheetah-95"
+    "linked_car_id": "shitzu-jetmax",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-024",
@@ -237,17 +295,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked at the rooftop level of the North Downtown parking deck.",
-    "linked_car_id": "pfister-growler"
-  },
-  {
-    "pin_id": "pin-025",
-    "category": "Free Car",
-    "title": "Pfister Comet Retro Custom",
-    "region": "Vice Beach",
-    "map_x": "",
-    "map_y": "",
-    "description": "Parked under the neon palm sign outside the Ocean Drive retro arcade.",
-    "linked_car_id": "pfister-comet-retro"
+    "linked_car_id": "pfister-growler",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-026",
@@ -257,7 +311,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Spawns at the late-night street tuner meetup lot near the Port Gellhorn warehouse district.",
-    "linked_car_id": "annis-elegy-retro"
+    "linked_car_id": "annis-elegy-retro",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-027",
@@ -267,7 +327,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked behind the electronics import shop in central Vice City mainland.",
-    "linked_car_id": "dinka-sugoi"
+    "linked_car_id": "dinka-sugoi",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-028",
@@ -277,7 +343,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked at the North Beach tennis club parking lot.",
-    "linked_car_id": "ubermacht-sentinel-classic"
+    "linked_car_id": "ubermacht-sentinel-classic",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-029",
@@ -287,7 +359,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked in the VIP executive bay beneath the Downtown bank tower.",
-    "linked_car_id": "bravado-buffalo-stx"
+    "linked_car_id": "bravado-buffalo-stx",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-030",
@@ -297,7 +375,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked outside the custom performance muffler shop in Port Gellhorn.",
-    "linked_car_id": "vapid-dominator-asp"
+    "linked_car_id": "vapid-dominator-asp",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-031",
@@ -307,7 +391,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked in the gravel driveway outside Jason's motel safehouse near Port Gellhorn.",
-    "linked_car_id": "vapid-ganado"
+    "linked_car_id": "vapid-ganado",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-032",
@@ -317,7 +407,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked in front of the historic bakery on the main boulevard of Little Cuba.",
-    "linked_car_id": "vapid-stanier-55"
+    "linked_car_id": "vapid-stanier-55",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-033",
@@ -327,7 +423,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked at the bayside heliport VIP lounge in Downtown Vice.",
-    "linked_car_id": "benefactor-schafter-v12"
+    "linked_car_id": "benefactor-schafter-v12",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-034",
@@ -337,7 +439,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked outside the security guardhouse at the entrance to Starfish Island.",
-    "linked_car_id": "gallivanter-baller-ii"
+    "linked_car_id": "gallivanter-baller-ii",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-035",
@@ -347,7 +455,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked outside the VIP nightclub entrance on Ocean Drive.",
-    "linked_car_id": "albany-cavalcade-xl"
+    "linked_car_id": "albany-cavalcade-xl",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-036",
@@ -357,7 +471,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked at the panoramic scenic lodge near the summit of Mount Kalaga.",
-    "linked_car_id": "benefactor-dubsta"
+    "linked_car_id": "benefactor-dubsta",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-037",
@@ -367,7 +487,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked at the ranger station lot overlooking Watson Bay.",
-    "linked_car_id": "declasse-granger-3600lx"
+    "linked_car_id": "declasse-granger-3600lx",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-038",
@@ -377,7 +503,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked at the Mud Club off-road pit on the northern border of Grassrivers.",
-    "linked_car_id": "vapid-dominator-buggy-67"
+    "linked_car_id": "vapid-dominator-buggy-67",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-039",
@@ -387,7 +519,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked at the trailhead campsite in western Mount Kalaga National Park.",
-    "linked_car_id": "vapid-caracara-4x4"
+    "linked_car_id": "vapid-caracara-4x4",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-040",
@@ -397,7 +535,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked on the sandy beach access trail on the westernmost island of Leonida Keys.",
-    "linked_car_id": "vapid-riata-classic"
+    "linked_car_id": "vapid-riata-classic",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-041",
@@ -407,7 +551,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked beside the airboat repair shack in deep Grassrivers.",
-    "linked_car_id": "declasse-walton-l35"
+    "linked_car_id": "declasse-walton-l35",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-042",
@@ -417,7 +567,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Leaning against the wooden fire watchtower in northern Mount Kalaga.",
-    "linked_car_id": "dinka-enduro"
+    "linked_car_id": "dinka-enduro",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-043",
@@ -427,7 +583,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked at the motocross dirt jumps north of Ambrosia.",
-    "linked_car_id": "maibatsu-sanchez"
+    "linked_car_id": "maibatsu-sanchez",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-044",
@@ -437,7 +599,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked beside the glass atrium of the Downtown tech plaza.",
-    "linked_car_id": "nagasaki-carbon-rs"
+    "linked_car_id": "nagasaki-carbon-rs",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-045",
@@ -447,7 +615,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Docked at the Washington Beach public marina pier.",
-    "linked_car_id": "shitzu-squalo"
+    "linked_car_id": "shitzu-squalo",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-046",
@@ -457,7 +631,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Beached near the lifeguard tower on central Ocean Beach.",
-    "linked_car_id": "speedophile-seashark"
+    "linked_car_id": "speedophile-seashark",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-047",
@@ -467,7 +647,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Resting on the wooden boardwalk launch inside the Grassrivers mangrove trail.",
-    "linked_car_id": "crest-kayak"
+    "linked_car_id": "crest-kayak",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-048",
@@ -477,7 +663,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Parked inside the gated motorpool of the Leonida Highway Patrol headquarters.",
-    "linked_car_id": "bravado-gauntlet-interceptor"
+    "linked_car_id": "bravado-gauntlet-interceptor",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-049",
@@ -487,7 +679,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Inside the locked security office at the end of Pier 3 in Port Gellhorn.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-050",
@@ -497,7 +695,13 @@
     "map_x": "",
     "map_y": "",
     "description": "On the workbench inside the poacher cabin deep in the Grassrivers swamp.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-051",
@@ -507,7 +711,13 @@
     "map_x": "",
     "map_y": "",
     "description": "At the top platform of the abandoned radio relay tower on Mount Kalaga.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-052",
@@ -517,7 +727,13 @@
     "map_x": "",
     "map_y": "",
     "description": "On the mahogany desk inside the master study of the central Starfish Island mansion.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-053",
@@ -527,7 +743,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Hidden inside a military surplus crate at the ruined fort on the final Key island.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-054",
@@ -537,7 +759,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Behind the industrial boiler inside the Ambrosia refinery complex.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-055",
@@ -547,7 +775,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Inside the backroom storage shed behind the scrap yard in Little Haiti.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-056",
@@ -557,7 +791,13 @@
     "map_x": "",
     "map_y": "",
     "description": "On the rooftop helipad service stairwell of the North Beach luxury condo.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-057",
@@ -567,7 +807,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Behind the art deco neon flamingo sign atop the Ocean Drive hotel.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-058",
@@ -577,7 +823,13 @@
     "map_x": "",
     "map_y": "",
     "description": "On the observation balcony of the Downtown amphitheater overlooking Vice Bay.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-059",
@@ -587,7 +839,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Cast in dried mud beside a snapped cypress tree in western Grassrivers.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-060",
@@ -597,7 +855,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Framed inside the walk-in closet of the main Starfish Island estate.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-061",
@@ -607,7 +871,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Resting on the ocean floor 40 feet below the reef east of Leonida Keys.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-062",
@@ -617,7 +887,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Submerged beneath the burned wooden fishing boat in central Lake Leonida.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-063",
@@ -627,7 +903,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Sealed bathroom upstairs at the Ocean Beach motor lodge paying tribute to 1980s Vice City.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-064",
@@ -637,7 +919,13 @@
     "map_x": "",
     "map_y": "",
     "description": "On the misty cliff ledge overlooking the northern valley between 00:00 and 03:00.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-065",
@@ -647,7 +935,13 @@
     "map_x": "",
     "map_y": "",
     "description": "After delivering Salty Squid rum to Shirley, climb the side alley fence behind Three Sheets Liquor. Talk to the parrot for the generator clue ($1,354 cash) and crack the storage room safe ($934 cash + key valuable).",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-066",
@@ -657,7 +951,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Triggered while crossing the Keys bridge; follow the black smoke into Grassrivers wetlands to loot $1,200 in cocaine and a flare gun before the Kingfishers gang arrives.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-067",
@@ -667,7 +967,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Clear the tiger and incoming Kingfishers gang at Manatee Motel near Grassrivers. Loot $462 table cash, $971 from the safe, $800 in cocaine, and the Kingfishers Laird 350 Sniper in the adjacent room.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-068",
@@ -677,7 +983,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Follow the screams into the Hamlet warehouse in South Vice-Dale and take out the gang inside to grab the unique Marabunta Grande Hobo Shotgun, $368 cash, and the Javier Gomez Collectible Card behind the left shelves.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-069",
@@ -687,7 +999,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Combat-free early-game jackpot north of Hamlet with dead gang members inside. Loot cocaine from the indoor/outdoor vans and teddy-bear rooms, plus $400 cash and the Leroy Rook (Silver) Collectible Card from the office safe.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-070",
@@ -697,7 +1015,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Exiting the Key Lento Ammu-Nation frequently triggers hostile thugs outside; defeat them bare-handed and loot a free SM-69 Sniper Rifle from the bed of their pickup truck.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-071",
@@ -707,7 +1031,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Fence drop-off location in Key Lento where you can sell cocaine stash bags, jewelry, and marked bills collected from early-game farming spots for instant cash.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-072",
@@ -717,7 +1047,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Spotted parked along the main thoroughfare near the Dominion Hotel in Vice Beach.",
-    "linked_car_id": "unnamed-pegassi-sports-car"
+    "linked_car_id": "unnamed-pegassi-sports-car",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-073",
@@ -727,7 +1063,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Dive underwater with scuba gear beside the stranded yacht and red buoy off North Mariana County to find the SMG near a submerged rock.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-074",
@@ -737,7 +1079,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Approach the rusted armored self-propelled gun wreck on the Bobcat Bight shoreline and open its top hatch to collect the combat knife.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-075",
@@ -747,7 +1095,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Shoot down a crashed airboat hanging from a tree northwest of the Bobcat Bight armored wreck to loot this custom pistol.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-076",
@@ -757,7 +1111,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Shoot down a couch suspended in a tree near Freedom Tattoo in Port Gellhorn and sit on it to discover the hidden revolver.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-077",
@@ -767,7 +1127,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Enter Room 115 at the motel east of the racetrack in western Leonard County and pick up the pistol inside the room.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-078",
@@ -777,7 +1143,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Stealthily clear the warehouse north of VCIA, move the blocking pallets with a forklift, and loot the tactical rifle from a case inside the caged room.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-079",
@@ -787,7 +1159,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Unlock the office door inside the same Vicedale County warehouse using code 789987 and open the safe with code 031462.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-080",
@@ -797,7 +1175,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Enter the trailer 300m south of the Vicedale County warehouse and climb down the floor hatch into an underground bunker to claim the machine pistol.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-081",
@@ -807,7 +1191,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Open the roll-up shutter inside the large pink building complex in Tequesta and knock over the stacked toilet paper rolls to access the rifle.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-082",
@@ -817,7 +1207,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Enter the open warehouse in Hamlet where a captive is being tortured, eliminate the guards, and loot the shotgun from the weapon case.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-083",
@@ -827,7 +1223,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Observed driving along the main avenue past the Boardwalk Hotel in Vice Beach.",
-    "linked_car_id": "unnamed-pegassi-sports-car"
+    "linked_car_id": "unnamed-pegassi-sports-car",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-084",
@@ -837,7 +1239,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Travel by boat to the eastern sandbar near Permet Keys and open the hatch of a wooden shipwreck to loot this suppressed pistol.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-085",
@@ -847,7 +1255,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Reach the small islet northeast of Southworld by boat and pick up the shotgun lying inside a beached wooden shipwreck.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-086",
@@ -857,7 +1271,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Clear out the Kingfishers gang hideout marked by a yellow alligator icon in southern Mariana County and loot the rifle inside the main cabin.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-087",
@@ -867,7 +1287,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Flip the exterior breaker switch at the western Pelican Valley compound, open the safe with 0072 for the 0212 clue, and unlock the nearby shack with 0212.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-088",
@@ -877,7 +1303,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Travel to the central marsh shack in Pelican Valley and pick up the scoped sniper rifle on the wooden porch beside a dead alligator.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-089",
@@ -887,7 +1319,13 @@
     "map_x": "",
     "map_y": "",
     "description": "Enter the interior of the same central Pelican Valley marsh shack to loot the heavy revolver from the floor.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   },
   {
     "pin_id": "pin-090",
@@ -897,6 +1335,28 @@
     "map_x": "",
     "map_y": "",
     "description": "Eliminate the Kingfishers gang members at Manatee Motel in eastern Mariana County and open the weapon case inside the left room.",
-    "linked_car_id": ""
+    "linked_car_id": "",
+    "video_url": "",
+    "channel_name": "",
+    "channel_url": "",
+    "verified": "",
+    "slug": "",
+    "updated": ""
+  },
+  {
+    "pin_id": "pin-091",
+    "category": "Weapon",
+    "title": "Chromium W-10 Legendary SMG",
+    "region": "La Perle",
+    "map_x": "69.71",
+    "map_y": "4.53",
+    "description": "Chromium W-10, a legendary unique SMG in GTA 6. It's inside the La Perle Trap House, a San4San illegal operation in La Perle, north Vice City.",
+    "linked_car_id": "",
+    "video_url": "https://youtu.be/wWVeEMvQGPg?si=lc1HEr2Wo0mI4JPA",
+    "channel_name": "100% Guides",
+    "channel_url": "https://www.youtube.com/@100Guides",
+    "verified": "",
+    "slug": "",
+    "updated": ""
   }
 ]
