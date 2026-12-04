@@ -106,9 +106,15 @@ export const VEHICLES: Vehicle[] = (vehicleRows as Row[])
   .map(toVehicle)
   .filter((v) => v.id && v.name);
 
-// Pins without coordinates are left off the map (and get no page) instead of piling up
-// at the centre; fill map_x / map_y using https://gta6vicedb.com/?coords to bring them back.
-const placed = (r: Row) => str(r.map_x) !== '' && str(r.map_y) !== '';
+// Pins without valid coordinates (empty, or outside 0-100) are left off the map and get no
+// page, instead of piling up at the centre or being clamped onto the map edge.
+// Fill map_x / map_y using https://gta6vicedb.com/?coords to bring them back.
+const pct = (v: unknown) => {
+  const s = str(v);
+  const n = Number(s);
+  return s !== '' && Number.isFinite(n) && n >= 0 && n <= 100;
+};
+const placed = (r: Row) => pct(r.map_x) && pct(r.map_y);
 export const UNPLACED_PIN_COUNT = (pinRows as Row[]).filter((r) => str(r.pin_id) && !placed(r)).length;
 export const PINS: MapPin[] = uniqueSlugs(
   (pinRows as Row[]).filter(placed).map(toPin).filter((p) => p.pin_id && p.title),

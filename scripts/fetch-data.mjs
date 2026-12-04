@@ -64,6 +64,18 @@ for (const [tab, out] of Object.entries(TABS)) {
     console.warn(`[fetch-data] ${tab} failed (${err.message}); keeping cached ${out}`);
   }
 }
+// Map_Pins coordinates are percentages (0-100). Anything else hides the pin, so say which.
+try {
+  const pins = JSON.parse(readFileSync(new URL('../src/data/pins.json', import.meta.url), 'utf8'));
+  const ok = (v) => String(v ?? '').trim() !== '' && Number(v) >= 0 && Number(v) <= 100;
+  for (const p of pins) {
+    const x = String(p.map_x ?? '').trim();
+    const y = String(p.map_y ?? '').trim();
+    if ((x || y) && !(ok(x) && ok(y))) {
+      console.warn(`[fetch-data] ${p.pin_id}: map_x/map_y "${x}, ${y}" must be 0-100 (use ?coords); pin hidden`);
+    }
+  }
+} catch {}
 if (failed) console.warn(`[fetch-data] ${failed} tab(s) used cached data`);
 
 // Look up title + channel for every YouTube link in Map_Pins via YouTube's public oEmbed
