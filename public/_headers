@@ -1,4 +1,9 @@
+# Response headers for Cloudflare (Workers static assets read this file; so does Netlify).
 /tiles/*
   Cache-Control: public, max-age=31536000, immutable
+
 /images/*
   Cache-Control: public, max-age=604800
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable

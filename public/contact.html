@@ -30,8 +30,7 @@
       <strong>Response Time:</strong> Typically within 1–2 business days
     </div>
 
-    <form name="contact" method="POST" data-netlify="true">
-      <input type="hidden" name="form-name" value="contact" />
+    <form id="contact" action="mailto:contact@gta6vicedb.com" method="GET">
 
       <label for="name">Your Name or Handle</label>
       <input type="text" id="name" name="name" placeholder="e.g., ViceCityDriver" required />
@@ -50,8 +49,20 @@
       <label for="message">Message</label>
       <textarea id="message" name="message" rows="5" placeholder="Include vehicle name, map coordinates, or relevant URLs..." required></textarea>
 
-      <button type="submit">Send Message</button>
+      <button type="submit">Open in Email App</button>
+      <p style="font-size:0.85em;opacity:0.8">This opens your email app with the message filled in. You can also write to contact@gta6vicedb.com directly.</p>
     </form>
   </div>
+  <script>
+    // No server on a static host: build the email in the visitor's own mail app.
+    document.getElementById('contact').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var f = e.target;
+      var topic = f.topic.options[f.topic.selectedIndex].text;
+      var body = f.message.value + '\n\n-- ' + f.name.value + ' <' + f.email.value + '>';
+      location.href = 'mailto:contact@gta6vicedb.com?subject=' + encodeURIComponent('[VICE.DB] ' + topic) +
+        '&body=' + encodeURIComponent(body);
+    });
+  </script>
 </body>
 </html>
