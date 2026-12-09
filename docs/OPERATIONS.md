@@ -4,7 +4,7 @@
 
 ```
 Google Sheet (Vehicles, Map_Pins)  ──┐
-images-src/vehicles/<id>.png       ──┼─▶ npm run build ─▶ dist/ (정적 HTML 74+페이지, sitemap.xml) ─▶ Netlify
+images-src/vehicles/<id>.png       ──┼─▶ npm run build ─▶ dist/ (정적 HTML 74+페이지, sitemap.xml) ─▶ Cloudflare (Workers 정적 사이트)
                                      │   ① fetch-data   시트 → src/data/*.json
                                      │   ② process-images  스크린샷 → WebP 1280/640
                                      └   ③ vite build + prerender  페이지별 HTML·메타·sitemap
@@ -75,7 +75,7 @@ images-src/vehicles/<id>.png       ──┼─▶ npm run build ─▶ dist/ (�
 2. Xbox 설정 → 환경설정 → 캡처 및 공유 → **OneDrive 자동 업로드** 켜기. (캡처 해상도는 1080p SDR 권장: 파일이 작음)
 3. PC/폰에서 OneDrive의 캡처 파일을 **차량 id로 이름 변경** (`grotti-cheetah.png`).
 4. GitHub 저장소 → `images-src/vehicles/` → Add file → Upload files → Commit.
-5. Netlify가 자동 빌드 → 해당 차량 페이지·카드·og:image에 반영.
+5. Cloudflare가 자동 빌드 → 해당 차량 페이지·카드·og:image에 반영.
 
 > 한 번에 10~20대씩 몰아서: 차고/딜러에서 연속 촬영 → 이름 변경 → 한 번에 업로드.
 > 금지: 실물 자동차 사진, AI 생성 이미지, 타 사이트·위키 이미지 복사.
@@ -91,12 +91,13 @@ images-src/vehicles/<id>.png       ──┼─▶ npm run build ─▶ dist/ (�
    - ✏️ DB 차량의 위키 문서가 최근 48시간 내 실질 수정됨 (서식·오타 수정 제외) → 가격·스펙 변경 확인
    - 📰 최근 2일 뉴스
    - ❓ DB에 있는데 어느 위키에도 없는 차량 → 가짜/추측 데이터일 가능성, 확인 후 삭제 또는 이름 수정
-4. 같은 시각 Netlify 빌드를 트리거해 **전날 시트 수정이 자동 반영**됩니다.
+4. 같은 시각 사이트 빌드(Cloudflare)를 트리거해 **전날 시트 수정이 자동 반영**됩니다.
 
 ### 자동 배포 1회 설정
-1. Netlify → Site configuration → Build & deploy → **Build hooks** → Add build hook (이름: daily) → URL 복사
+1. Cloudflare → Workers & Pages → vice-db → Settings → Builds → **Deploy Hooks** → Add (이름: daily, 브랜치: main) → URL 복사
 2. GitHub 저장소 → Settings → Secrets and variables → Actions → New repository secret
-   - Name: `NETLIFY_BUILD_HOOK` / Secret: 복사한 URL
+   - Name: `CLOUDFLARE_DEPLOY_HOOK` / Secret: 복사한 URL
+   - (이전 기간 동안 `NETLIFY_BUILD_HOOK`이 남아 있으면 둘 다 빌드됩니다. Netlify를 끄면 그 시크릿은 삭제)
 3. 급할 때: Actions 탭 → "Daily GTA 6 updates" → Run workflow (수집+배포 즉시 실행)
 
 > 위키 내용은 **확인용 링크**로만 씁니다. 위키 문장을 시트에 복사하지 말고, 사실(가격·제조사 등)만 확인해 직접 쓰세요.
@@ -117,3 +118,34 @@ images-src/vehicles/<id>.png       ──┼─▶ npm run build ─▶ dist/ (�
 - [ ] About / Privacy / Terms / Contact 페이지 확인 (About의 운영자 소개를 본인 상황에 맞게 수정)
 - [ ] Search Console에 색인된 페이지가 수십 개 이상 보일 때 신청
 - [ ] 승인 후: `public/ads.txt` 추가 (`google.com, pub-XXXXXXXX, DIRECT, f08c47fec0942fa0`), `AdSlot.tsx`에 광고 코드 연결
+
+## 부록. Netlify → Cloudflare 이전 (1회, 약 30분 + DNS 반영 대기)
+
+저장소 루트의 `wrangler.jsonc`로 **Workers 정적 사이트**(dist 폴더를 그대로 서비스)로 배포합니다.
+무료 한도: 정적 파일 요청 무제한, 버전당 파일 20,000개(현재 약 900개), 파일당 25 MiB.
+
+### 1단계. 프로젝트 만들기 (사이트는 아직 Netlify에서 계속 운영)
+1. https://dash.cloudflare.com → **Workers & Pages** → Create → **Import a repository** → `sagong76/vice-db`
+2. 빌드 설정
+   - Project name: `vice-db` (wrangler.jsonc의 name과 같아야 함)
+   - Build command: `npm run build`
+   - Deploy command: `npx wrangler deploy`
+   - (Node 버전은 저장소의 `.node-version` = 22를 자동으로 씀)
+3. Deploy → 3~5분 뒤 `https://vice-db.<계정이름>.workers.dev` 생성
+   - 주소는 vice-db → Settings → Domains & Routes 에서 확인
+4. 확인: 지도·핀 팝업, `/weapons/`, `/vehicles/`, 없는 주소(`/abc`)가 404 페이지, `/sitemap.xml`
+
+### 2단계. 도메인 옮기기
+1. Cloudflare 홈 → **Add a domain** → `gta6vicedb.com` → Free 플랜
+2. 기존 DNS 레코드를 자동으로 가져옴. 목록을 확인 (특히 **MX/TXT** 메일·구글 인증 레코드는 그대로 둠)
+3. 안내된 **네임서버 2개**를 도메인 구입처의 네임서버 설정에 입력 → 수 분~24시간 내 활성화 메일
+4. vice-db → Settings → Domains & Routes → **Add → Custom domain** → `gta6vicedb.com`, `www.gta6vicedb.com`
+   - Netlify를 가리키던 기존 A/CNAME 레코드가 있으면 먼저 삭제해야 추가됨
+5. https://gta6vicedb.com 응답 헤더에 `server: cloudflare`가 보이면 완료
+
+### 3단계. 마무리
+1. 위 "자동 배포 1회 설정"대로 `CLOUDFLARE_DEPLOY_HOOK` 시크릿 등록 → Actions에서 Run workflow로 확인
+2. 문의 메일: 도메인 → **Email → Email Routing** (무료) → `contact@gta6vicedb.com`을 본인 메일로 전달
+   - 문의 폼은 Netlify Forms 대신 방문자의 메일 앱을 여는 방식으로 바뀜
+3. Google Search Console: 도메인 그대로라 재등록 불필요. sitemap 한 번 다시 제출
+4. 1주일 정상 운영 확인 후 Netlify 사이트 삭제, GitHub 시크릿 `NETLIFY_BUILD_HOOK` 삭제, 저장소의 `netlify.toml` 삭제

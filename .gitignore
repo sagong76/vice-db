@@ -5,3 +5,4 @@ dist-server
 public/images/vehicles/
 src/data/images.json
 public/images/locations/
+.wrangler/

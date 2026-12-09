@@ -57,13 +57,17 @@ jobs:
             --body-file report.md
 
   # Rebuild the site daily so Google Sheet edits go live without a manual deploy.
-  # Needs repo secret NETLIFY_BUILD_HOOK (Netlify > Build & deploy > Build hooks).
+  # Needs repo secret CLOUDFLARE_DEPLOY_HOOK (Cloudflare > Workers & Pages > vice-db >
+  # Settings > Builds > Deploy Hooks). NETLIFY_BUILD_HOOK still works while both hosts run.
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Trigger Netlify build
+      - name: Trigger site build
         env:
-          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+          CF_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+          NETLIFY_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
         run: |
-          if [ -z "$HOOK" ]; then echo "NETLIFY_BUILD_HOOK not set; skipping"; exit 0; fi
-          curl -fsS -X POST -d '{}' "$HOOK"
+          fired=0
+          if [ -n "$CF_HOOK" ]; then curl -fsS -X POST "$CF_HOOK"; echo; echo "Cloudflare build triggered"; fired=1; fi
+          if [ -n "$NETLIFY_HOOK" ]; then curl -fsS -X POST -d '{}' "$NETLIFY_HOOK"; echo "Netlify build triggered"; fired=1; fi
+          if [ "$fired" = 0 ]; then echo "No deploy hook secret set; skipping"; fi
