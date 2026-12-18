@@ -97,7 +97,7 @@ images-src/vehicles/<id>.png       ──┼─▶ npm run build ─▶ dist/ (�
 1. Cloudflare → Workers & Pages → vice-db → Settings → Builds → **Deploy Hooks** → Add (이름: daily, 브랜치: main) → URL 복사
 2. GitHub 저장소 → Settings → Secrets and variables → Actions → New repository secret
    - Name: `CLOUDFLARE_DEPLOY_HOOK` / Secret: 복사한 URL
-   - (이전 기간 동안 `NETLIFY_BUILD_HOOK`이 남아 있으면 둘 다 빌드됩니다. Netlify를 끄면 그 시크릿은 삭제)
+   - 매일 배포는 Cloudflare만 빌드합니다. 남아 있는 `NETLIFY_BUILD_HOOK` 시크릿은 더 이상 쓰이지 않으니 삭제해도 됩니다.
 3. 급할 때: Actions 탭 → "Daily GTA 6 updates" → Run workflow (수집+배포 즉시 실행)
 
 > 위키 내용은 **확인용 링크**로만 씁니다. 위키 문장을 시트에 복사하지 말고, 사실(가격·제조사 등)만 확인해 직접 쓰세요.
